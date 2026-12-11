@@ -1,0 +1,8 @@
+qa/
+scripts/
+**/*.md
+*.md
+.hallmark/
+screenshots/
+*.log
+node_modules/

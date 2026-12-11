@@ -1,0 +1,8 @@
+node_modules/
+qa/node_modules/
+.hallmark/
+screenshots/
+*.log
+.vercel/
+lighthouse/
+qa/node_modules
