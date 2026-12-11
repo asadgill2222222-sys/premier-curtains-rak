@@ -22,7 +22,7 @@ The custom error page is `404.html`. Search engines can discover the eleven publ
 
 Import the repository, select the **Other** framework preset and use the repository root. Leave the install and build commands empty. The output directory is `.`. Deploy the static files directly.
 
-The initial site origin is `https://premier-curtains-rak.vercel.app`. When the permanent domain is connected, run the following command from the repository, commit the updated HTML, sitemap and robots file, and redeploy.
+The initial site origin is `https://premier-curtains-rak-eqa8.vercel.app`. When the permanent domain is connected, run the following command from the repository, commit the updated HTML, sitemap and robots file, and redeploy.
 
 ```sh
 node scripts/set-site-url.mjs https://real-domain

@@ -61,7 +61,7 @@ async function inspectReferences(servicePage) {
       const value = el.getAttribute(key);
       if (!value) continue;
       const items = key.endsWith('srcset') ? value.split(',').map(item => item.trim().split(/\s+/)[0]) : [value];
-      for (const item of items.map(v => v.replace('https://premier-curtains-rak.vercel.app', location.origin))) checkReference(item, document.baseURI, el.tagName === 'A');
+      for (const item of items.map(v => v.replace('https://premier-curtains-rak-eqa8.vercel.app', location.origin))) checkReference(item, document.baseURI, el.tagName === 'A');
     }
   }
   const visitedSheets = new Set();
